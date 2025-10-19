@@ -1,0 +1,1 @@
+import { Stack } from 'expo-router';import { CartProvider } from '../context/CartContext';import { StatusBar } from 'expo-status-bar';export default function RootLayout(){return(<CartProvider><StatusBar style="dark"/><Stack screenOptions={{headerTitle:'Frutas y Verduras Omar',headerShadowVisible:false,headerTitleStyle:{fontWeight:'800'}}}/></CartProvider>);}

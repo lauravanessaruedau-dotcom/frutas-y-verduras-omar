@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "frutas-verduras-omar",
+    "slug": "frutas-verduras-omar",
+    "scheme": "frutasverdurasomar",
+    "plugins": [
+      "expo-router"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/hero.png",
+    "splash": {
+      "image": "./assets/hero.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ecfdf5"
+    },
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.omar.frutasyverduras",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/hero.png",
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
